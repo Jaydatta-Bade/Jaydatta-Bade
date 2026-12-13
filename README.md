@@ -1,16 +1,38 @@
-<h1 align="center">Hi 👋, I'm Jaydatta</h1>
-<h3 align="center">AI Engineer</h3>
+<div align="center">
 
-- 💬 Ask me about **AI, ML, NLP, LLMs, Data Science and Analytics**
+# Jaydatta Bade
 
-- 📫 How to reach me **jaydattabade11@gmail.com**
+**AI engineer in Pune, India.** I build LLM agents and RAG systems for legal and compliance work, and I make them show their evidence.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/jaybade11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="jaybade11" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/jaydattabade11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jaydattabade11" height="30" width="40" /></a>
-<a href="https://instagram.com/jaybade_11" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jaybade_11" height="30" width="40" /></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-jaydattabade.com-1f2937?style=flat-square)](https://jaydattabade.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jaydattabade11-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaydattabade11/)
+[![Email](https://img.shields.io/badge/Email-jaydattabade11%40gmail.com-6b7280?style=flat-square&logo=gmail&logoColor=white)](mailto:jaydattabade11@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+</div>
+
+### What I work on
+
+- **Agents that hold up in production.** LangGraph pipelines where rule checks run first, specialist agents do the reading, and a verifier signs off before a person sees the result.
+- **Answers you can check.** Quotes matched to the source text, every claim tied to the chunk it cites, and risk scored by rules instead of the model.
+- **Models that run where the data lives.** Self-hosted open models on vLLM, tuned for throughput and cost on large volumes of long documents.
+
+### Right now
+
+- AI engineer at **Lawstronaut / FilersKeepers**: QC agents for legal retention records, a pipeline that turns legal documents into structured JSON, and Qwen3-30B-A3B self-hosted on vLLM.
+- Before this: KYC document extraction with self-hosted vision models at **Airtel**, and multi-agent and RAG systems at **EY GDS**.
+
+### Featured projects
+
+| Project | What it does | Worth a look because |
+| --- | --- | --- |
+| [**VendorGate**](https://github.com/Jaydatta-Bade/vendorgate) | First-pass review of a new SaaS or AI vendor in about a minute: contract, policy and AI governance agents work in parallel over A2A, then a person approves. | Rules make the risk call, not the LLM. 95% of risk tiers in range on 30 labelled cases, at $0.0025 a review. |
+| [**ClauseLens MCP**](https://github.com/Jaydatta-Bade/clauselens-mcp) | A live MCP server that turns Claude or Cursor into a contract reviewer. | It drops any quote it can't find word for word in the contract. SSRF-hardened, 44 tests. |
+| [**AnchorAG**](https://github.com/Jaydatta-Bade/anchorag) | Grounded RAG over 1,200 arXiv papers with simple, hybrid and multi-hop retrieval. | 1.00 citation accuracy on a 50-question test set, and hybrid p95 latency cut from 63.7s to 11.1s. |
+
+### Tools I use most
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,aws,azure,gcp,pytorch,ts,nextjs,githubactions" alt="Tech stack" />
+
+Also: LangGraph, MCP, A2A, vLLM, pgvector, LangSmith, Modal
+
+<!-- Open to remote AI engineer, AI solutions engineer and forward deployed engineer roles. -->
