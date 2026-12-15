@@ -2,7 +2,11 @@
 
 # Jaydatta Bade
 
-**AI engineer in Pune, India.** I build LLM agents and RAG systems for legal and compliance work, and I make them show their evidence.
+**AI Engineer** building production AI agents and RAG systems.
+
+I've shipped AI into legal tech, telecom and life sciences: multi-agent pipelines, self-hosted open models, and retrieval that cites its sources.
+
+Based in Pune, India. Open to AI engineer, AI solutions engineer and forward deployed engineer roles, remote or on-site, and available to start immediately.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jaydattabade.com-1f2937?style=flat-square)](https://jaydattabade.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jaydattabade11-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaydattabade11/)
@@ -34,5 +38,3 @@
 <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker,aws,azure,gcp,pytorch,ts,nextjs,githubactions" alt="Tech stack" />
 
 Also: LangGraph, MCP, A2A, vLLM, pgvector, LangSmith, Modal
-
-<!-- Open to remote AI engineer, AI solutions engineer and forward deployed engineer roles. -->
