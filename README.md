@@ -20,7 +20,7 @@ Based in Pune, India. Open to AI engineer, AI solutions engineer and forward dep
 - **Answers you can check.** Quotes matched to the source text, every claim tied to the chunk it cites, and risk scored by rules instead of the model.
 - **Models that run where the data lives.** Self-hosted open models on vLLM, tuned for throughput and cost on large volumes of long documents.
 
-### Right now
+### Recent work
 
 - AI engineer at **Lawstronaut / FilersKeepers**: QC agents for legal retention records, a pipeline that turns legal documents into structured JSON, and Qwen3-30B-A3B self-hosted on vLLM.
 - Before this: KYC document extraction with self-hosted vision models at **Airtel**, and multi-agent and RAG systems at **EY GDS**.
