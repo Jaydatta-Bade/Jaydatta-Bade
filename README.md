@@ -22,7 +22,7 @@ Based in Pune, India. Open to AI engineer, AI solutions engineer and forward dep
 
 ### Recent work
 
-- AI engineer at **Lawstronaut / FilersKeepers**: QC agents for legal retention records, a pipeline that turns legal documents into structured JSON, and Qwen3-30B-A3B self-hosted on vLLM.
+- AI engineer at FilersKeepers: QC agents for legal retention records, a pipeline that turns legal documents into structured JSON, and a document tagging tool that uses TypeSafe Jev to match content to an internal taxonomy.
 - Before this: KYC document extraction with self-hosted vision models at **Airtel**, and multi-agent and RAG systems at **EY GDS**.
 
 ### Featured projects
