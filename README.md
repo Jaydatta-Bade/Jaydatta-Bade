@@ -16,7 +16,7 @@ Based in Pune, India. Open to AI engineer, AI solutions engineer and forward dep
 
 ### What I work on
 
-- **Agents where they earn their place.** Multi-agent LangGraph and A2A systems when a task needs judgement, and plain rule checks when a fixed workflow is enough.
+- **Agents where they earn their place.** Multi-agent LangGraph and A2A systems when a task needs judgement, and deterministic rules when a fixed workflow is enough.
 - **Answers you can check.** Quotes matched to the source text, every claim tied to the chunk it cites, and risk scored by rules instead of the model.
 - **Models that run where the data lives.** Self-hosted open models on vLLM, tuned for throughput and cost on large volumes of long documents.
 
