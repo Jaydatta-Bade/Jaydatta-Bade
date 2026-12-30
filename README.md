@@ -6,7 +6,7 @@
 
 I've shipped AI into legal tech, telecom and life sciences: multi-agent pipelines, self-hosted open models, and retrieval that cites its sources.
 
-Based in Pune, India. Open to AI engineer, AI solutions engineer and forward deployed engineer roles, remote or on-site, and available to start immediately.
+Based in Pune, India. Open to AI engineer, AI solutions engineer and forward deployed engineer roles, remote or on-site, and available from January 2027.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-jaydattabade.com-1f2937?style=flat-square)](https://jaydattabade.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jaydattabade11-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaydattabade11/)
